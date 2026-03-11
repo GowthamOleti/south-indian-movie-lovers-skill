@@ -1,0 +1,4 @@
+interface:
+  display_name: "South Indian Movie Lovers"
+  short_description: "Audience playbook for South Indian cinema fandom"
+  default_prompt: "Use $south-indian-movie-lovers to tailor recommendations, messaging, or product ideas for South Indian movie fan behavior, interests, and FDFS culture."
